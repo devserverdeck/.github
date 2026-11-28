@@ -16,14 +16,14 @@
 
 The Dev Server Deck Agent runs on your own machine (Windows, Linux, and macOS in preview) and connects it to your dashboard. Your code and files stay on your machine.
 
-- **Download:** [latest release](https://github.com/devserverdeck/DevServerDeckAgent-Releases/releases/latest)
+- **Download:** [latest release](https://github.com/devserverdeck/dsd-agent-releases/releases/latest)
 - **Signed updates:** every release ships a signed update manifest and SHA-256 checksums.
 
 ## Repositories
 
 | Repository | What it is |
 | --- | --- |
-| [DevServerDeckAgent-Releases](https://github.com/devserverdeck/DevServerDeckAgent-Releases) | Public binary releases and install script for the Agent |
+| [dsd-agent-releases](https://github.com/devserverdeck/dsd-agent-releases) | Public binary releases and install script for the Agent |
 
 ## Contact
 
